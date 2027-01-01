@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>Monopoly Saint Germain - 6ème tour</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <p class="kicker">Deux dés · Un destin</p>
+        <h1>Monopoly Saint Germain<br />- 6ème tour</h1>
+        <p class="lede">Lance les dés, et la question se révèle.</p>
+      </header>
+
+      <div class="layout">
+        <main>
+          <section class="table" aria-label="Table de lancer">
+            <p class="table-label">Le lancer du destin</p>
+
+            <div class="dice-row">
+              <div class="die-wrap">
+                <div class="die" id="dieA" role="img" aria-label="Premier dé"></div>
+                <span class="die-value" id="valueA">–</span>
+              </div>
+              <span class="plus" aria-hidden="true">+</span>
+              <div class="die-wrap">
+                <div class="die" id="dieB" role="img" aria-label="Second dé"></div>
+                <span class="die-value" id="valueB">–</span>
+              </div>
+            </div>
+
+            <div>
+              <div class="total" id="totalBox" aria-live="polite">
+                <span class="total-label">Total</span>
+                <span class="total-num" id="totalNum">?</span>
+              </div>
+            </div>
+
+            <div>
+              <button class="roll-btn" id="rollBtn" type="button">Lancer les dés</button>
+            </div>
+
+            <div class="table-tools">
+              <button class="ghost-btn" id="soundBtn" type="button" aria-pressed="true">Son : activé</button>
+            </div>
+
+            <div class="confetti" id="confetti" aria-hidden="true"></div>
+          </section>
+
+          <section class="question-card" id="questionCard" aria-live="polite">
+            <p class="question-tag" id="questionTag">La question</p>
+            <p class="question-text" id="questionText">La question apparaîtra ici après le lancer.</p>
+            <p class="question-sub" id="questionSub">Lance les dés pour la révéler.</p>
+          </section>
+        </main>
+
+      </div>
+
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
